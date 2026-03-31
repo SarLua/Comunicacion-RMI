@@ -20,8 +20,8 @@ public class Cliente {
         Scanner sc = new Scanner(System.in);
 
         try {
-            Registry regis = LocateRegistry.getRegistry("192.168.10.X", 2049);
-            Sistema si = (Sistema) Naming.lookup("//192.168.10.X:2049/Sistema");
+            Registry regis = LocateRegistry.getRegistry("localhost", 2049);
+            Sistema si = (Sistema) Naming.lookup("//localhost:2049/Sistema");
 
             while (true) {
                 String menu = JOptionPane.showInputDialog(
